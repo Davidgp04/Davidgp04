@@ -1,16 +1,15 @@
-## Hi there 👋
+## 👋 About Me
 
-<!--
-**Davidgp04/Davidgp04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a data engineering practitioner focused on building reliable, business-driven data systems.
 
-Here are some ideas to get you started:
+## 🛠️ Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work primarily with Python, SQL, Apache Airflow, and AWS, designing and implementing ETL pipelines that transform raw data into decision-ready assets. My focus is not just on moving data — it’s on building pipelines that are maintainable, automated, and aligned with measurable business impact.
+
+## ⚙️ Engineering Approach
+
+I apply Lean thinking to data engineering by eliminating unnecessary data movement, reducing operational friction, and prioritizing simplicity in system design. I optimize for clarity, automation, and long-term maintainability rather than quick fixes.
+
+## 🚀 Direction
+
+I’m particularly interested in designing scalable data workflows that support decision-making at scale. My goal is to grow into a data engineer who not only writes clean code but architects efficient, production-grade data platforms.
