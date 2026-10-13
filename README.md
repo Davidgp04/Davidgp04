@@ -1,15 +1,11 @@
 ## 👋 About Me
 
-I’m a data engineering practitioner focused on building reliable, business-driven data systems.
+I'm David, a Backend Developer specializing in Python-based frameworks and backend development.
 
-## 🛠️ Stack
+## 🛠️ Tech Stack
 
-I work primarily with Python, SQL, Apache Airflow, and AWS, designing and implementing ETL pipelines that transform raw data into decision-ready assets. My focus is not just on moving data — it’s on building pipelines that are maintainable, automated, and aligned with measurable business impact.
+I primarily work with Python, Django, FastAPI, and relational databases such as PostgreSQL and MySQL. I also have experience with JavaScript and NoSQL databases, including MongoDB and Neo4j, as well as frontend fundamentals such as HTML5 and CSS3.
 
 ## ⚙️ Engineering Approach
 
-I apply Lean thinking to data engineering by eliminating unnecessary data movement, reducing operational friction, and prioritizing simplicity in system design. I optimize for clarity, automation, and long-term maintainability rather than quick fixes.
-
-## 🚀 Direction
-
-I’m particularly interested in designing scalable data workflows that support decision-making at scale. My goal is to grow into a data engineer who not only writes clean code but architects efficient, production-grade data platforms.
+I value simplicity, clean architecture, and Lean principles. My goal is to build maintainable, efficient solutions that address real customer needs without introducing unnecessary complexity.
